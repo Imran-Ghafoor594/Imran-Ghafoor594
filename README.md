@@ -107,8 +107,8 @@ Here are a few of the projects I am most proud of, spanning computer vision, pre
 
 
 <p align="center">
-  <a href="https://coderlegion.com/user/Imran+Ghafoor">
-    <img src="https://coderlegion.com/profile-stats-badge/Imran+Ghafoor.svg" width="750" alt="Coder Legion Stats" />
+  <a href="https://coderlegion.com/user/Imran+Ghafoor?ref=6420&amp;utm_source=codercard&amp;utm_medium=embed">
+    <img src="https://coderlegion.com/codercard/Imran+Ghafoor.svg" width="750" alt="Coder Legion Stats" />
   </a>
 </p>
 
