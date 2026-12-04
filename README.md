@@ -81,7 +81,7 @@ I am a 3rd year $\color{#0A84FF}\textbf{\textsf{BS Artificial Intelligence stude
 
 | Core Stack | Backend & Databases | AI & Tools |
 | :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=python&theme=dark" /><br/>**Language** | <img src="https://skillicons.dev/icons?i=mongodb,mysql,neo4j&theme=dark" /><br/>**Databases** | <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn,git,github,vscode&theme=dark" /><br/>**AI/ML & Ecosystem** |
+| <img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark" alt="Python, HTML, CSS, JavaScript" /><br/>**Languages** | <img src="https://skillicons.dev/icons?i=mongodb,mysql,neo4j&theme=dark" /><br/>**Databases** | <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn,git,github,vscode&theme=dark" /><br/>**AI/ML & Ecosystem** |
 
 </div>
 
